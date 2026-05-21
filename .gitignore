@@ -178,6 +178,12 @@ dmypy.json
 # pytype static type analyzer
 .pytype/
 
+# backend/.gitignore
+.env
+*.env
+__pycache__/
+.venv/
+
 # Cython debug symbols
 cython_debug/
 
